@@ -27,18 +27,39 @@ void sum_range() {
     (void)acc;
 }
 
+void vector_reverse() {
+    std::vector<int> values;
+    values.push_back(1);
+    values.push_back(2);
+    values.push_back(3);
+    std::vector<int> rev;
+    for (std::size_t i = values.size(); i > 0; --i) rev.push_back(values[i - 1]);
+    (void)rev;
+}
+
+void parity_count() {
+    int evens = 0, odds = 0;
+    for (int i = 1; i <= 20; ++i) {
+        if (i % 2 == 0) evens += 1; else odds += 1;
+    }
+    (void)evens;
+    (void)odds;
+}
+
 extern "C" int vivid_harbor();
-extern "C" void prime_thorn();
-extern "C" void golden_marble();
-extern "C" void cedar_compass();
+extern "C" void eager_maple();
+extern "C" void swift_crescent();
+extern "C" void amber_lantern();
 
 int main() {
     alternate_sum();
     bit_flip();
     min_of_two();
     sum_range();
-    prime_thorn();
-    golden_marble();
-    cedar_compass();
+    vector_reverse();
+    parity_count();
+    eager_maple();
+    swift_crescent();
+    amber_lantern();
     return vivid_harbor();
 }
